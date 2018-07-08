@@ -11,7 +11,7 @@ Each student will need to execute 'pip install watson_developer_cloud' for the p
 
 The code was testing with Python 3.6.
 
-All credit is given to Dale Lane for the fantastic job he did with Machine Learning for Kids without intangling him in any 
+All credit is given to Dale Lane for the fantastic job he did with Machine Learning for Kids without entangling him in any 
 of my mistakes potentially here. 
 
 Direct corrections and suggestions for this Python code to: donniebryson@gmail.com 
